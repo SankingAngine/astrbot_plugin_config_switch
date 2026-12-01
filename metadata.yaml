@@ -1,0 +1,6 @@
+name: astrbot_plugin_config_switch
+author: SankingAngine
+display_name: 配置切换
+description: 增强版配置切换：独立对话数据 + 分支管理 + AI自动命名 + 重命名/删除
+version: 2.2.1
+repo: https://github.com/SankingAngine/astrbot_plugin_config_switch
